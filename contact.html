@@ -1,0 +1,2154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Support | Enterprise E-commerce Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                        },
+                        success: {
+                            500: '#10b981',
+                            600: '#059669',
+                        },
+                        warning: {
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    },
+                    fontFamily: {
+                        'display': ['Plus Jakarta Sans', 'Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                        'body': ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-glow': 'pulse-glow 2s ease-in-out infinite',
+                        'slide-in': 'slide-in 0.5s ease-out',
+                        'bounce-in': 'bounce-in 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55)',
+                        'rotate-3d': 'rotate-3d 30s linear infinite',
+                        'float-slow': 'float-slow 10s ease-in-out infinite',
+                        'pulse-soft': 'pulse-soft 5s ease-in-out infinite',
+                        'orbit': 'orbit 20s linear infinite',
+                        'orbit-reverse': 'orbit-reverse 25s linear infinite',
+                        'glow': 'glow 3s ease-in-out infinite',
+                        'spin-slow': 'spin-slow 50s linear infinite',
+                        'particle-float': 'particle-float 15s linear infinite',
+                        'particle-rotate': 'particle-rotate 20s linear infinite',
+                        'data-float': 'data-float 8s ease-in-out infinite',
+                        'connection-pulse': 'connection-pulse 4s ease-in-out infinite',
+                        'platform-float': 'platform-float 12s ease-in-out infinite',
+                        'bounce-slow': 'bounce-slow 3s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        },
+                        'float-slow': {
+                            '0%, 100%': { transform: 'translateY(0px) rotate(0deg)' },
+                            '33%': { transform: 'translateY(-25px) rotate(5deg)' },
+                            '66%': { transform: 'translateY(15px) rotate(-5deg)' },
+                        },
+                        'pulse-glow': {
+                            '0%, 100%': { opacity: 1 },
+                            '50%': { opacity: 0.7 },
+                        },
+                        'pulse-soft': {
+                            '0%, 100%': { transform: 'scale(1)', opacity: 1 },
+                            '50%': { transform: 'scale(1.1)', opacity: 0.8 },
+                        },
+                        'slide-in': {
+                            '0%': { transform: 'translateX(100%)', opacity: 0 },
+                            '100%': { transform: 'translateX(0)', opacity: 1 },
+                        },
+                        'bounce-in': {
+                            '0%': { transform: 'scale(0.3)', opacity: 0 },
+                            '50%': { transform: 'scale(1.05)' },
+                            '70%': { transform: 'scale(0.9)' },
+                            '100%': { transform: 'scale(1)', opacity: 1 },
+                        },
+                        'bounce-slow': {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        },
+                        'rotate-3d': {
+                            '0%': { transform: 'rotateY(0deg) rotateX(8deg)' },
+                            '100%': { transform: 'rotateY(360deg) rotateX(8deg)' },
+                        },
+                        'orbit': {
+                            '0%': { transform: 'rotate(0deg) translateX(280px) rotate(0deg)' },
+                            '100%': { transform: 'rotate(360deg) translateX(280px) rotate(-360deg)' },
+                        },
+                        'orbit-reverse': {
+                            '0%': { transform: 'rotate(0deg) translateX(320px) rotate(0deg)' },
+                            '100%': { transform: 'rotate(-360deg) translateX(320px) rotate(360deg)' },
+                        },
+                        'glow': {
+                            '0%, 100%': { boxShadow: '0 0 50px rgba(59, 130, 246, 0.6)' },
+                            '50%': { boxShadow: '0 0 100px rgba(59, 130, 246, 0.9)' },
+                        },
+                        'spin-slow': {
+                            '0%': { transform: 'rotate(0deg)' },
+                            '100%': { transform: 'rotate(360deg)' },
+                        },
+                        'particle-float': {
+                            '0%': { transform: 'translateY(100vh) rotate(0deg)' },
+                            '100%': { transform: 'translateY(-100px) rotate(720deg)' },
+                        },
+                        'particle-rotate': {
+                            '0%': { transform: 'rotate(0deg)' },
+                            '100%': { transform: 'rotate(360deg)' },
+                        },
+                        'data-float': {
+                            '0%, 100%': { transform: 'translate(0, 0) rotate(0deg)' },
+                            '25%': { transform: 'translate(20px, -15px) rotate(5deg)' },
+                            '50%': { transform: 'translate(-15px, 20px) rotate(-5deg)' },
+                            '75%': { transform: 'translate(10px, -25px) rotate(3deg)' },
+                        },
+                        'connection-pulse': {
+                            '0%, 100%': { opacity: 0.3 },
+                            '50%': { opacity: 1 },
+                        },
+                        'platform-float': {
+                            '0%, 100%': { transform: 'translateY(0) rotateX(0) rotateY(0)' },
+                            '25%': { transform: 'translateY(-10px) rotateX(5deg) rotateY(5deg)' },
+                            '50%': { transform: 'translateY(5px) rotateX(-5deg) rotateY(-5deg)' },
+                            '75%': { transform: 'translateY(-15px) rotateX(8deg) rotateY(8deg)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-gradient: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+            --success-gradient: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            --warning-gradient: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            font-family: 'Inter', sans-serif;
+            position: relative;
+            overflow-x: hidden;
+        }
+        
+        /* Background decorative elements */
+        .bg-grid {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                linear-gradient(rgba(59, 130, 246, 0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(59, 130, 246, 0.05) 1px, transparent 1px);
+            background-size: 50px 50px;
+            z-index: -1;
+            opacity: 0.5;
+        }
+        
+        /* Main container */
+        .container {
+            width: 100%;
+            max-width: 1600px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 10;
+        }
+        
+        /* Professional card with advanced effects */
+        .professional-card {
+            background: linear-gradient(145deg, #ffffff, #f8fafc);
+            border-radius: 32px;
+            box-shadow: 
+                0 25px 50px -12px rgba(0, 0, 0, 0.08),
+                inset 0 1px 0 rgba(255, 255, 255, 0.9),
+                inset 0 -1px 0 rgba(0, 0, 0, 0.05);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            position: relative;
+        }
+        
+        .professional-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: var(--primary-gradient);
+            z-index: 20;
+        }
+        
+        .professional-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 
+                0 35px 60px -15px rgba(0, 0, 0, 0.12),
+                inset 0 1px 0 rgba(255, 255, 255, 0.9),
+                inset 0 -1px 0 rgba(0, 0, 0, 0.05);
+        }
+        
+        @media (min-width: 1024px) {
+            .professional-card {
+                flex-direction: row;
+                min-height: 900px;
+            }
+        }
+        
+        /* Left panel - Enhanced brand showcase with 3D visualization */
+        .brand-panel {
+            flex: 1;
+            background: var(--primary-gradient);
+            padding: 70px 60px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            color: white;
+            position: relative;
+            overflow: hidden;
+            min-height: 650px;
+        }
+        
+        .brand-panel::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(255, 255, 255, 0.15) 0%, transparent 60%),
+                radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.1) 0%, transparent 60%),
+                url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        
+        /* Enhanced 3D Visualization Section */
+        .visualization-container {
+            position: relative;
+            width: 100%;
+            height: 500px;
+            margin: 40px 0;
+            perspective: 1800px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: visible;
+        }
+        
+        .scene-3d {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transform-style: preserve-3d;
+            animation: rotate-3d 30s linear infinite;
+        }
+        
+        /* CENTER IMAGE WITHOUT BOX */
+        .center-image-no-box {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 500px;
+            height: 500px;
+            z-index: 25;
+            border-radius: 20px;
+            overflow: visible;
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .center-image-no-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            border-radius: 15px;
+            transition: transform 0.6s ease;
+            filter: drop-shadow(0 30px 60px rgba(0, 0, 0, 0.5));
+        }
+        
+        .center-image-no-box:hover img {
+            transform: scale(1.05);
+        }
+        
+        /* Orbiting Elements */
+        .orbiting-element {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform-style: preserve-3d;
+            z-index: 15;
+        }
+        
+        .orbiting-element.platform-orbit {
+            animation: orbit 20s linear infinite;
+        }
+        
+        .orbiting-element.platform-orbit:nth-child(2) {
+            animation: orbit-reverse 25s linear infinite;
+            animation-delay: -7s;
+        }
+        
+        .orbiting-element.platform-orbit:nth-child(3) {
+            animation-duration: 22s;
+            animation-delay: -3s;
+        }
+        
+        .orbiting-element.platform-orbit:nth-child(4) {
+            animation-duration: 28s;
+            animation-delay: -10s;
+        }
+        
+        .orbiting-element.platform-orbit:nth-child(5) {
+            animation-duration: 18s;
+            animation-delay: -5s;
+        }
+        
+        /* Enhanced E-commerce Platforms */
+        .ecommerce-platform {
+            width: 180px;
+            height: 120px;
+            background: rgba(255, 255, 255, 0.25);
+            border: 2px solid rgba(255, 255, 255, 0.4);
+            border-radius: 20px;
+            backdrop-filter: blur(25px);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            transform-style: preserve-3d;
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+            cursor: pointer;
+            box-shadow: 0 35px 70px rgba(0, 0, 0, 0.3);
+            position: relative;
+            overflow: hidden;
+            animation: platform-float 12s ease-in-out infinite;
+        }
+        
+        .ecommerce-platform::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.8), transparent);
+            animation: glow 3s ease-in-out infinite;
+        }
+        
+        .ecommerce-platform::after {
+            content: '';
+            position: absolute;
+            inset: -2px;
+            background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            border-radius: 22px;
+            z-index: -1;
+        }
+        
+        .ecommerce-platform:hover {
+            transform: translateZ(100px) scale(1.3) rotateY(15deg);
+            background: rgba(255, 255, 255, 0.35);
+            box-shadow: 0 60px 120px rgba(0, 0, 0, 0.5);
+        }
+        
+        .platform-icon {
+            font-size: 36px;
+            margin-bottom: 12px;
+            color: white;
+            filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.4));
+            transition: transform 0.5s ease;
+        }
+        
+        .ecommerce-platform:hover .platform-icon {
+            transform: scale(1.3) rotate(20deg);
+        }
+        
+        .platform-name {
+            font-size: 18px;
+            font-weight: 800;
+            color: white;
+            text-align: center;
+            margin-bottom: 8px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            text-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+        }
+        
+        .platform-stats {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.95);
+            text-align: center;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+        
+        /* Enhanced Connection Lines */
+        .connection-line {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 3px;
+            height: 280px;
+            background: linear-gradient(to bottom, transparent, rgba(255, 255, 255, 0.5), transparent);
+            transform-origin: top center;
+            transform: translate(-50%, -50%) rotate(var(--rotation));
+            z-index: 10;
+            animation: connection-pulse 4s ease-in-out infinite;
+        }
+        
+        .connection-line::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, transparent, rgba(255, 255, 255, 0.2), transparent);
+            animation: connection-pulse 4s ease-in-out infinite reverse;
+        }
+        
+        /* Enhanced Floating Data Points */
+        .floating-data {
+            position: absolute;
+            width: 90px;
+            height: 90px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            font-weight: 900;
+            color: white;
+            animation: data-float 8s ease-in-out infinite;
+            backdrop-filter: blur(20px);
+            border: 3px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0 20px 45px rgba(0, 0, 0, 0.3);
+            z-index: 10;
+            text-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+        }
+        
+        .floating-data::before {
+            content: '';
+            position: absolute;
+            inset: -4px;
+            background: linear-gradient(45deg, rgba(255, 255, 255, 0.15), transparent);
+            border-radius: 50%;
+            z-index: -1;
+        }
+        
+        /* Adjusted positions */
+        .data-1 { top: 10%; left: 10%; animation-delay: 0s; }
+        .data-2 { top: 90%; right: 10%; animation-delay: 1.5s; }
+        .data-3 { bottom: 15%; left: 5%; animation-delay: 3s; }
+        .data-4 { top: 30%; right: 20%; animation-delay: 4.5s; }
+        .data-5 { top: 75%; left: 25%; animation-delay: 2s; }
+        .data-6 { bottom: 30%; right: 5%; animation-delay: 5s; }
+        
+        /* Floating Icons */
+        .floating-icon {
+            position: absolute;
+            width: 60px;
+            height: 60px;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            color: white;
+            animation: float-slow 10s ease-in-out infinite;
+            backdrop-filter: blur(15px);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            z-index: 8;
+        }
+        
+        .icon-1 { top: 5%; right: 5%; animation-delay: 0s; }
+        .icon-2 { top: 80%; left: 3%; animation-delay: 2s; }
+        .icon-3 { bottom: 10%; right: 15%; animation-delay: 4s; }
+        .icon-4 { top: 20%; left: 15%; animation-delay: 6s; }
+        
+        /* Floating Rings */
+        .floating-ring {
+            position: absolute;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            animation: particle-rotate 20s linear infinite;
+            z-index: 5;
+        }
+        
+        .ring-1 { width: 150px; height: 150px; top: 15%; left: 3%; animation-delay: 0s; }
+        .ring-2 { width: 100px; height: 100px; bottom: 25%; right: 3%; animation-delay: 10s; }
+        .ring-3 { width: 180px; height: 180px; top: 65%; left: 75%; animation-delay: 5s; }
+        
+        /* Right panel - Enhanced contact form */
+        .contact-panel {
+            flex: 1.3;
+            padding: 70px 80px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background: white;
+            position: relative;
+        }
+        
+        /* Progress indicator */
+        .form-progress {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 40px;
+        }
+        
+        .progress-step {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: #e2e8f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            font-weight: 600;
+            color: #64748b;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        
+        .progress-step.active {
+            background: var(--primary-gradient);
+            color: white;
+            box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+        }
+        
+        .progress-step.completed {
+            background: var(--success-gradient);
+            color: white;
+        }
+        
+        .progress-line {
+            flex: 1;
+            height: 3px;
+            background: #e2e8f0;
+            position: relative;
+        }
+        
+        .progress-line.active {
+            background: var(--primary-gradient);
+        }
+        
+        /* Enhanced header */
+        .header-section {
+            margin-bottom: 50px;
+        }
+        
+        .badge-group {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 25px;
+            flex-wrap: wrap;
+        }
+        
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-size: 14px;
+            font-weight: 600;
+            color: white;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .badge-primary {
+            background: var(--primary-gradient);
+        }
+        
+        .badge-success {
+            background: var(--success-gradient);
+        }
+        
+        .badge-warning {
+            background: var(--warning-gradient);
+        }
+        
+        .main-heading {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 48px;
+            font-weight: 900;
+            color: #1e293b;
+            margin-bottom: 20px;
+            line-height: 1.1;
+            letter-spacing: -0.5px;
+            background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            position: relative;
+        }
+        
+        .main-heading::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 80px;
+            height: 4px;
+            background: var(--primary-gradient);
+            border-radius: 2px;
+        }
+        
+        .sub-heading {
+            font-size: 18px;
+            color: #64748b;
+            line-height: 1.7;
+            max-width: 600px;
+            font-weight: 400;
+            margin-top: 30px;
+        }
+        
+        /* Enhanced form styling */
+        .form-container {
+            width: 100%;
+        }
+        
+        .form-group {
+            margin-bottom: 32px;
+            position: relative;
+        }
+        
+        .form-label {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+            color: #334155;
+            font-size: 15px;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+        }
+        
+        .form-label i {
+            margin-right: 12px;
+            color: #3b82f6;
+            font-size: 16px;
+            width: 24px;
+            text-align: center;
+        }
+        
+        .form-input-wrapper {
+            position: relative;
+        }
+        
+        .form-input {
+            width: 100%;
+            padding: 20px 25px;
+            border: 2px solid #e2e8f0;
+            border-radius: 14px;
+            font-size: 16px;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            background: #f8fafc;
+            color: #1e293b;
+            font-weight: 500;
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .form-input:focus {
+            outline: none;
+            border-color: #3b82f6;
+            background: white;
+            box-shadow: 0 8px 25px rgba(59, 130, 246, 0.15);
+            transform: translateY(-2px);
+        }
+        
+        .form-input::placeholder {
+            color: #94a3b8;
+        }
+        
+        .input-helper {
+            font-size: 13px;
+            color: #64748b;
+            margin-top: 8px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        
+        /* Phone number input styling */
+        .phone-input-container {
+            display: flex;
+            border-radius: 14px;
+            overflow: hidden;
+            border: 2px solid #e2e8f0;
+            background: #f8fafc;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .phone-input-container:focus-within {
+            border-color: #3b82f6;
+            background: white;
+            box-shadow: 0 8px 25px rgba(59, 130, 246, 0.15);
+            transform: translateY(-2px);
+        }
+        
+        .phone-prefix {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0 20px;
+            background: #e2e8f0;
+            color: #475569;
+            font-weight: 600;
+            font-size: 16px;
+            min-width: 90px;
+            border-right: 2px solid #e2e8f0;
+        }
+        
+        .phone-input {
+            border: none;
+            border-radius: 0;
+            padding: 20px 25px;
+            flex: 1;
+            background: transparent;
+            font-size: 16px;
+            font-weight: 500;
+            color: #1e293b;
+            width: 100%;
+        }
+        
+        .phone-input:focus {
+            outline: none;
+            box-shadow: none;
+            transform: none;
+        }
+        
+        /* Character counter */
+        .char-counter {
+            position: absolute;
+            right: 15px;
+            bottom: 15px;
+            font-size: 12px;
+            color: #94a3b8;
+            background: white;
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-weight: 500;
+        }
+        
+        /* Enhanced submit button */
+        .submit-btn {
+            background: var(--primary-gradient);
+            color: white;
+            border: none;
+            padding: 22px 50px;
+            border-radius: 14px;
+            font-size: 17px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            width: 100%;
+            letter-spacing: 0.3px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            box-shadow: 0 12px 30px rgba(37, 99, 235, 0.25);
+            margin-top: 30px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .submit-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: left 0.6s ease;
+        }
+        
+        .submit-btn:hover::before {
+            left: 100%;
+        }
+        
+        .submit-btn:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(37, 99, 235, 0.35);
+        }
+        
+        .submit-btn:active {
+            transform: translateY(-1px);
+        }
+        
+        .submit-btn:disabled {
+            opacity: 0.7;
+            cursor: not-allowed;
+            transform: none !important;
+        }
+        
+        /* Enhanced trust section */
+        .trust-section {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 50px;
+            padding-top: 40px;
+            border-top: 1px solid #e2e8f0;
+        }
+        
+        .trust-badge {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            color: #475569;
+            font-weight: 600;
+            padding: 15px;
+            background: #f8fafc;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+            transition: all 0.3s ease;
+        }
+        
+        .trust-badge:hover {
+            border-color: #3b82f6;
+            background: white;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+        }
+        
+        .trust-badge i {
+            font-size: 22px;
+            color: #3b82f6;
+            width: 40px;
+            height: 40px;
+            background: rgba(59, 130, 246, 0.1);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        /* Enhanced stats */
+        .stats-section {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 60px;
+            padding: 40px;
+            background: #f8fafc;
+            border-radius: 20px;
+            border: 1px solid #e2e8f0;
+        }
+        
+        .stat-item {
+            text-align: center;
+            padding: 20px;
+            background: white;
+            border-radius: 16px;
+            border: 1px solid #e2e8f0;
+            transition: all 0.3s ease;
+        }
+        
+        .stat-item:hover {
+            border-color: #3b82f6;
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+        }
+        
+        .stat-number {
+            font-size: 42px;
+            font-weight: 900;
+            color: #2563eb;
+            margin-bottom: 10px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+        }
+        
+        .stat-icon {
+            font-size: 24px;
+            opacity: 0.8;
+        }
+        
+        .stat-label {
+            font-size: 15px;
+            color: #64748b;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        /* Enhanced notification */
+        .notification {
+            position: fixed;
+            bottom: 40px;
+            right: 40px;
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            border: 1px solid #e2e8f0;
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            transform: translateX(500px);
+            opacity: 0;
+            transition: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            z-index: 1000;
+            max-width: 450px;
+            animation: slide-in 0.5s ease-out forwards;
+        }
+        
+        .notification.show {
+            transform: translateX(0);
+            opacity: 1;
+        }
+        
+        .notification-icon {
+            width: 70px;
+            height: 70px;
+            background: var(--success-gradient);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 28px;
+            flex-shrink: 0;
+            box-shadow: 0 10px 25px rgba(16, 185, 129, 0.3);
+        }
+        
+        .close-notification {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: #f1f5f9;
+            border: none;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            cursor: pointer;
+            color: #64748b;
+            transition: all 0.2s ease;
+        }
+        
+        .close-notification:hover {
+            background: #e2e8f0;
+            color: #1e293b;
+        }
+        
+        /* Loading overlay */
+        .loading-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 2000;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+        
+        .loading-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .loading-spinner {
+            width: 80px;
+            height: 80px;
+            border: 5px solid #e2e8f0;
+            border-top-color: #3b82f6;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin-bottom: 30px;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 1200px) {
+            .brand-panel, .contact-panel {
+                padding: 50px 40px;
+            }
+            
+            .main-heading {
+                font-size: 42px;
+            }
+            
+            .visualization-container {
+                height: 450px;
+            }
+            
+            .center-image-no-box {
+                width: 340px;
+                height: 340px;
+            }
+            
+            .ecommerce-platform {
+                width: 160px;
+                height: 110px;
+            }
+        }
+        
+        @media (max-width: 1023px) {
+            .professional-card {
+                flex-direction: column;
+                border-radius: 24px;
+            }
+            
+            .brand-panel {
+                min-height: auto;
+            }
+            
+            .trust-section, .stats-section {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .notification {
+                right: 20px;
+                left: 20px;
+                max-width: calc(100% - 40px);
+            }
+            
+            .visualization-container {
+                height: 400px;
+                margin: 30px 0;
+            }
+            
+            .center-image-no-box {
+                width: 300px;
+                height: 300px;
+            }
+            
+            .ecommerce-platform {
+                width: 140px;
+                height: 100px;
+            }
+            
+            .floating-data {
+                width: 80px;
+                height: 80px;
+                font-size: 16px;
+            }
+            
+            .phone-prefix {
+                min-width: 80px;
+                padding: 0 15px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .visualization-container {
+                height: 350px;
+                margin: 20px 0;
+                perspective: 1200px;
+            }
+            
+            .center-image-no-box {
+                width: 260px;
+                height: 260px;
+            }
+            
+            .ecommerce-platform {
+                width: 120px;
+                height: 90px;
+            }
+            
+            .platform-icon {
+                font-size: 28px;
+                margin-bottom: 8px;
+            }
+            
+            .platform-name {
+                font-size: 16px;
+                margin-bottom: 4px;
+            }
+            
+            .platform-stats {
+                font-size: 11px;
+            }
+            
+            .floating-data {
+                width: 70px;
+                height: 70px;
+                font-size: 14px;
+            }
+            
+            .floating-icon {
+                width: 50px;
+                height: 50px;
+                font-size: 22px;
+            }
+            
+            .phone-prefix {
+                min-width: 70px;
+                padding: 0 12px;
+                font-size: 14px;
+            }
+            
+            .phone-input {
+                padding: 18px 20px;
+            }
+        }
+        
+        @media (max-width: 640px) {
+            .brand-panel, .contact-panel {
+                padding: 40px 30px;
+            }
+            
+            .main-heading {
+                font-size: 36px;
+            }
+            
+            .trust-section, .stats-section {
+                grid-template-columns: 1fr;
+            }
+            
+            .form-input {
+                padding: 18px 20px;
+            }
+            
+            .submit-btn {
+                padding: 20px 30px;
+            }
+            
+            .badge-group {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .visualization-container {
+                height: 300px;
+            }
+            
+            .center-image-no-box {
+                width: 220px;
+                height: 220px;
+            }
+            
+            .ecommerce-platform {
+                width: 100px;
+                height: 80px;
+            }
+            
+            .platform-icon {
+                font-size: 22px;
+                margin-bottom: 6px;
+            }
+            
+            .platform-name {
+                font-size: 14px;
+            }
+            
+            .platform-stats {
+                font-size: 10px;
+            }
+            
+            .floating-data {
+                width: 60px;
+                height: 60px;
+                font-size: 12px;
+            }
+            
+            .floating-icon {
+                width: 40px;
+                height: 40px;
+                font-size: 18px;
+            }
+            
+            .phone-prefix {
+                min-width: 65px;
+                padding: 0 10px;
+                font-size: 13px;
+            }
+        }
+        
+        /* Enhanced form validation */
+        .form-input.error, .phone-input-container.error {
+            border-color: #ef4444;
+            background: #fef2f2;
+            animation: shake 0.5s ease-in-out;
+        }
+        
+        .form-input.success, .phone-input-container.success {
+            border-color: #10b981;
+            background: #f0fdf4;
+        }
+        
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            10%, 30%, 50%, 70%, 90% { transform: translateX(-5px); }
+            20%, 40%, 60%, 80% { transform: translateX(5px); }
+        }
+        
+        .error-message {
+            color: #ef4444;
+            font-size: 13px;
+            margin-top: 8px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            display: none;
+        }
+        
+        .success-message {
+            color: #10b981;
+            font-size: 13px;
+            margin-top: 8px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            display: none;
+        }
+        
+        /* Loading animation for submit button */
+        .submit-btn.loading {
+            position: relative;
+            color: transparent;
+        }
+        
+        .submit-btn.loading::after {
+            content: '';
+            position: absolute;
+            width: 24px;
+            height: 24px;
+            border: 3px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            border-top-color: white;
+            animation: spin 1s linear infinite;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        /* Tooltip */
+        .tooltip {
+            position: relative;
+            display: inline-block;
+        }
+        
+        .tooltip .tooltip-text {
+            visibility: hidden;
+            width: 200px;
+            background-color: #1e293b;
+            color: white;
+            text-align: center;
+            border-radius: 8px;
+            padding: 10px;
+            position: absolute;
+            z-index: 100;
+            bottom: 125%;
+            left: 50%;
+            transform: translateX(-50%);
+            opacity: 0;
+            transition: opacity 0.3s;
+            font-size: 13px;
+            font-weight: 400;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+        
+        .tooltip .tooltip-text::after {
+            content: "";
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            margin-left: -5px;
+            border-width: 5px;
+            border-style: solid;
+            border-color: #1e293b transparent transparent transparent;
+        }
+        
+        .tooltip:hover .tooltip-text {
+            visibility: visible;
+            opacity: 1;
+        }
+        
+        /* Platform info overlay */
+        .platform-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 3000;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+        
+        .platform-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .platform-detail {
+            background: var(--primary-gradient);
+            padding: 40px;
+            border-radius: 25px;
+            max-width: 500px;
+            width: 90%;
+            text-align: center;
+            color: white;
+            transform: scale(0.9);
+            transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+            box-shadow: 0 40px 80px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .platform-overlay.active .platform-detail {
+            transform: scale(1);
+        }
+        
+        .close-overlay {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(255, 255, 255, 0.15);
+            border: none;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            color: white;
+            font-size: 22px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+        
+        .close-overlay:hover {
+            background: rgba(255, 255, 255, 0.25);
+            transform: rotate(90deg);
+        }
+    </style>
+</head>
+<body>
+    <!-- Background elements -->
+    <div class="bg-grid"></div>
+    
+    <!-- Platform Info Overlay -->
+    <div class="platform-overlay" id="platformOverlay">
+        <button class="close-overlay" id="closeOverlay">
+            <i class="fas fa-times"></i>
+        </button>
+        <div class="platform-detail">
+            <div class="platform-icon mb-6">
+                <i class="fas fa-shopping-cart text-4xl"></i>
+            </div>
+            <h3 id="platformName" class="text-2xl font-bold mb-4">E-Commerce Platform</h3>
+            <p id="platformDescription" class="mb-6 text-white/90 leading-relaxed">Detailed information about this platform</p>
+            <div class="grid grid-cols-2 gap-4 mb-6">
+                <div class="bg-white/20 p-3 rounded-lg backdrop-blur-sm">
+                    <div class="text-sm opacity-80 mb-1">Market Share</div>
+                    <div id="platformShare" class="text-xl font-bold">25%</div>
+                </div>
+                <div class="bg-white/20 p-3 rounded-lg backdrop-blur-sm">
+                    <div class="text-sm opacity-80 mb-1">Growth Rate</div>
+                    <div id="platformGrowth" class="text-xl font-bold">18%</div>
+                </div>
+            </div>
+            <button class="bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-blue-50 transition-all duration-300 transform hover:scale-105">
+                Learn More
+            </button>
+        </div>
+    </div>
+    
+    <div class="container">
+        <div class="professional-card">
+            <!-- Left panel - Enhanced 3D Visualization -->
+            <div class="brand-panel">
+                <div>
+                    <div class="flex items-center gap-4 mb-10">
+                        <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center shadow-lg">
+                            <i class="fas fa-shopping-cart text-3xl text-blue-600"></i>
+                        </div>
+                        <div>
+                            <h2 class="text-2xl font-bold text-white">E-Commerce Pro</h2>
+                            <p class="text-white/80 text-sm">Customers Solutions</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Enhanced 3D Visualization Section -->
+                    <div class="visualization-container">
+                        <div class="scene-3d">
+                            <!-- Connection Lines -->
+                            <!-- <div class="connection-line" style="--rotation: 0deg;"></div>
+                            <div class="connection-line" style="--rotation: 72deg;"></div>
+                            <div class="connection-line" style="--rotation: 144deg;"></div>
+                            <div class="connection-line" style="--rotation: 216deg;"></div>
+                            <div class="connection-line" style="--rotation: 288deg;"></div> -->
+                            
+                            <!-- CENTER IMAGE WITHOUT BOX -->
+                            <div class="center-image-no-box">
+                                <img src="2.png" alt="E-commerce Product">
+                            </div>
+                            
+                            <!-- Floating Icons -->
+                            <div class="floating-icon icon-1">
+                                <i class="fas fa-shopping-bag"></i>
+                            </div>
+                            <div class="floating-icon icon-2">
+                                <i class="fas fa-chart-pie"></i>
+                            </div>
+                            <div class="floating-icon icon-3">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <div class="floating-icon icon-4">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            
+                            <!-- Orbiting Platforms -->
+                            <div class="orbiting-element platform-orbit">
+                                <div class="ecommerce-platform" data-platform="shopify">
+                                    <div class="platform-icon">
+                                        <i class="fas fa-store"></i>
+                                    </div>
+                                    <div class="platform-name">Shopify</div>
+                                    <div class="platform-stats">25% Market Share</div>
+                                </div>
+                            </div>
+                            
+                            <div class="orbiting-element platform-orbit">
+                                <div class="ecommerce-platform" data-platform="woocommerce">
+                                    <div class="platform-icon">
+                                        <i class="fab fa-wordpress"></i>
+                                    </div>
+                                    <div class="platform-name">WooCommerce</div>
+                                    <div class="platform-stats">28% Market Share</div>
+                                </div>
+                            </div>
+                            
+                            <div class="orbiting-element platform-orbit">
+                                <div class="ecommerce-platform" data-platform="magento">
+                                    <div class="platform-icon">
+                                        <i class="fas fa-cube"></i>
+                                    </div>
+                                    <div class="platform-name">Magento</div>
+                                    <div class="platform-stats">12% Market Share</div>
+                                </div>
+                            </div>
+                            
+                            <div class="orbiting-element platform-orbit">
+                                <div class="ecommerce-platform" data-platform="bigcommerce">
+                                    <div class="platform-icon">
+                                        <i class="fas fa-chart-bar"></i>
+                                    </div>
+                                    <div class="platform-name">BigCommerce</div>
+                                    <div class="platform-stats">15% Market Share</div>
+                                </div>
+                            </div>
+                            
+                            <div class="orbiting-element platform-orbit">
+                                <div class="ecommerce-platform" data-platform="custom">
+                                    <div class="platform-icon">
+                                        <i class="fas fa-code"></i>
+                                    </div>
+                                    <div class="platform-name">Custom</div>
+                                    <div class="platform-stats">20% Market Share</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="text-center mt-8">
+                        <h3 class="text-xl font-bold text-white mb-3">Interactive Platform Visualization</h3>
+                        <p class="text-white/80 text-sm">Click on any platform to learn more about its features and market position</p>
+                    </div>
+                </div>
+                
+                <div class="mt-12">
+                    <div class="flex items-center gap-6">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 bg-green-500/20 rounded-lg flex items-center justify-center backdrop-blur-sm">
+                                <i class="fas fa-check text-green-400"></i>
+                            </div>
+                            <div>
+                                <p class="text-white font-semibold">30-Day Trial</p>
+                                <p class="text-white/70 text-sm">No credit card required</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 bg-blue-500/20 rounded-lg flex items-center justify-center backdrop-blur-sm">
+                                <i class="fas fa-headset text-blue-400"></i>
+                            </div>
+                            <div>
+                                <p class="text-white font-semibold">24/7 Support</p>
+                                <p class="text-white/70 text-sm">Average response: 2min</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Right panel - SIMPLIFIED contact form -->
+            <div class="contact-panel">
+                <div class="form-progress">
+                    <div class="progress-step active">1</div>
+                    <div class="progress-line"></div>
+                    <div class="progress-step">2</div>
+                    <div class="progress-line"></div>
+                    <div class="progress-step">3</div>
+                </div>
+                
+                <div class="header-section">
+                    <div class="badge-group">
+                        <div class="badge badge-primary">
+                            <i class="fas fa-crown"></i>
+                             Support
+                        </div>
+                        <div class="badge badge-success">
+                            <i class="fas fa-bolt"></i>
+                            Priority Response
+                        </div>
+                        <div class="badge badge-warning">
+                            <i class="fas fa-shield-alt"></i>
+                            Secure Form
+                        </div>
+                    </div>
+                    
+                    <h1 class="main-heading">Contact Our Support Team</h1>
+                    <p class="sub-heading">Get in touch with our expert team for immediate assistance with your e-commerce needs.</p>
+                </div>
+                
+                <div class="form-container">
+                    <form id="contactForm">
+                        <!-- Full Name -->
+                        <div class="form-group">
+                            <label class="form-label" for="fullName">
+                                <i class="fas fa-user-tie"></i> Full Name
+                            </label>
+                            <div class="form-input-wrapper">
+                                <input type="text" id="fullName" class="form-input" placeholder="Enter your full name" required>
+                            </div>
+                            <div class="input-helper">
+                                <i class="fas fa-info-circle text-blue-500"></i>
+                                Your complete name as per official records
+                            </div>
+                            <div class="error-message">
+                                <i class="fas fa-exclamation-circle"></i>
+                                Please enter a valid name (minimum 3 characters)
+                            </div>
+                        </div>
+                        
+                        <!-- Email -->
+                        <div class="form-group">
+                            <label class="form-label" for="email">
+                                <i class="fas fa-envelope"></i> Email Address
+                            </label>
+                            <div class="form-input-wrapper">
+                                <input type="email" id="email" class="form-input" placeholder="your.email@example.com" required>
+                            </div>
+                            <div class="error-message">
+                                <i class="fas fa-exclamation-circle"></i>
+                                Please enter a valid email address
+                            </div>
+                        </div>
+                        
+                        <!-- Phone - FIXED INDIAN FORMAT -->
+                        <div class="form-group">
+                            <label class="form-label" for="phone">
+                                <i class="fas fa-phone-alt"></i> Phone Number
+                            </label>
+                            <div class="form-input-wrapper">
+                                <div class="phone-input-container" id="phoneContainer">
+                                    <div class="phone-prefix">+91</div>
+                                    <input 
+                                        type="tel" 
+                                        id="phone" 
+                                        class="phone-input" 
+                                        placeholder="9876543210" 
+                                        required 
+                                        maxlength="10"
+                                        inputmode="numeric"
+                                        pattern="[0-9]*"
+                                    >
+                                </div>
+                            </div>
+                            <div class="input-helper">
+                                <i class="fas fa-info-circle text-blue-500"></i>
+                                Enter your 10-digit Indian mobile number (starting with 6-9-7-8)
+                            </div>
+                            <div class="error-message">
+                                <i class="fas fa-exclamation-circle"></i>
+                                Please enter a valid 10-digit Indian mobile number
+                            </div>
+                        </div>
+                        
+                        <!-- Address -->
+                        <div class="form-group">
+                            <label class="form-label" for="address">
+                                <i class="fas fa-map-marker-alt"></i> Address
+                            </label>
+                            <div class="form-input-wrapper">
+                                <input type="text" id="address" class="form-input" placeholder="Your complete address" required>
+                            </div>
+                            <div class="error-message">
+                                <i class="fas fa-exclamation-circle"></i>
+                                Please enter your address
+                            </div>
+                        </div>
+                        
+                        <!-- Message -->
+                        <div class="form-group">
+                            <label class="form-label" for="message">
+                                <i class="fas fa-comment-alt"></i> Your Message
+                            </label>
+                            <div class="form-input-wrapper">
+                                <textarea id="message" class="form-input" rows="5" placeholder="Tell us how we can help you..." required maxlength="500"></textarea>
+                                <div class="char-counter">
+                                    <span id="charCount">0</span>/500
+                                </div>
+                            </div>
+                            <div class="error-message">
+                                <i class="fas fa-exclamation-circle"></i>
+                                Please enter your message (minimum 20 characters)
+                            </div>
+                        </div>
+                        
+                        <!-- Newsletter -->
+                        <div class="flex items-center gap-4 mb-6">
+                            <input type="checkbox" id="newsletter" class="w-5 h-5 rounded border-gray-300 text-blue-600 focus:ring-blue-500">
+                            <label for="newsletter" class="text-gray-700 text-sm">
+                               awearness to our newsletter for e-commerce insights and updates
+                            </label>
+                        </div>
+                        
+                        <!-- Submit Button -->
+                        <button type="submit" class="submit-btn" id="submitBtn">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                        
+                        <p class="text-center text-gray-500 text-sm mt-6">
+                            By submitting, you agree to our 
+                            <a href="#" class="text-blue-600 hover:text-blue-800 font-medium">Privacy Policy</a> 
+                            and 
+                            <a href="#" class="text-blue-600 hover:text-blue-800 font-medium">Terms of Service</a>
+                        </p>
+                    </form>
+                    
+                    <!-- Enhanced trust section -->
+                    <div class="trust-section">
+                        <div class="trust-badge">
+                            <i class="fas fa-lock"></i>
+                            <div>
+                                <div class="font-bold text-gray-800">SSL Encrypted</div>
+                                <div class="text-gray-600 text-sm">security</div>
+                            </div>
+                        </div>
+                        
+                        <div class="trust-badge">
+                            <i class="fas fa-shield-alt"></i>
+                            <div>
+                                <div class="font-bold text-gray-800">GDPR Compliant</div>
+                                <div class="text-gray-600 text-sm">Data protection</div>
+                            </div>
+                        </div>
+                        
+                        <div class="trust-badge">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <div class="font-bold text-gray-800">24/7 Support</div>
+                                <div class="text-gray-600 text-sm">Always available</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Enhanced stats -->
+                    <div class="stats-section">
+                        <div class="stat-item">
+                            <div class="stat-number">
+                                2h
+                                <i class="fas fa-bolt stat-icon"></i>
+                            </div>
+                            <div class="stat-label">Response Time</div>
+                        </div>
+                        
+                        <div class="stat-item">
+                            <div class="stat-number">
+                                70%
+                                <i class="fas fa-star stat-icon"></i>
+                            </div>
+                            <div class="stat-label">Satisfaction Rate</div>
+                        </div>
+                        
+                        <div class="stat-item">
+                            <div class="stat-number">
+                                200+
+                                <i class="fas fa-users stat-icon"></i>
+                            </div>
+                            <div class="stat-label">Happy Customers</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Loading overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-spinner"></div>
+        <h3 class="text-2xl font-bold text-gray-800 mb-4">Sending Your Message</h3>
+        <p class="text-gray-600 text-lg">Connecting you with our support team...</p>
+        <div class="mt-8 flex gap-4">
+            <div class="w-3 h-3 bg-blue-500 rounded-full animate-pulse"></div>
+            <div class="w-3 h-3 bg-blue-500 rounded-full animate-pulse" style="animation-delay: 0.2s"></div>
+            <div class="w-3 h-3 bg-blue-500 rounded-full animate-pulse" style="animation-delay: 0.4s"></div>
+        </div>
+    </div>
+    
+    <!-- Enhanced notification -->
+    <div class="notification" id="notification">
+        <button class="close-notification" id="closeNotification">
+            <i class="fas fa-times"></i>
+        </button>
+        <div class="notification-icon">
+            <i class="fas fa-check"></i>
+        </div>
+        <div>
+            <h3 class="text-xl font-bold text-gray-800 mb-2">Message Sent Successfully!</h3>
+            <p class="text-gray-600 text-sm mb-3">Your message has been received by our support team.</p>
+            <div class="bg-blue-50 rounded-lg p-3">
+                <div class="flex items-center gap-2 text-blue-700 text-sm">
+                    <i class="fas fa-clock"></i>
+                    <span>We'll respond to you within 2 hours.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        
+        // Character counter for message
+        const messageInput = document.getElementById('message');
+        const charCount = document.getElementById('charCount');
+        
+        messageInput.addEventListener('input', () => {
+            const count = messageInput.value.length;
+            charCount.textContent = count;
+            
+            if (count > 400) {
+                charCount.style.color = '#ef4444';
+            } else if (count > 250) {
+                charCount.style.color = '#f59e0b';
+            } else {
+                charCount.style.color = '#10b981';
+            }
+        });
+        
+        // Form validation and submission
+        const contactForm = document.getElementById('contactForm');
+        const notification = document.getElementById('notification');
+        const closeNotification = document.getElementById('closeNotification');
+        const submitBtn = document.getElementById('submitBtn');
+        const loadingOverlay = document.getElementById('loadingOverlay');
+        const platformOverlay = document.getElementById('platformOverlay');
+        const closeOverlay = document.getElementById('closeOverlay');
+        const phoneInput = document.getElementById('phone');
+        const phoneContainer = document.getElementById('phoneContainer');
+        
+        // Platform data
+        const platformData = {
+            shopify: {
+                name: 'Shopify',
+                description: 'Leading cloud-based e-commerce platform for businesses of all sizes. Perfect for merchants who want an all-in-one solution with minimal technical overhead.',
+                share: '25%',
+                growth: '18%',
+                icon: 'fas fa-store'
+            },
+            woocommerce: {
+                name: 'WooCommerce',
+                description: 'Open-source e-commerce plugin for WordPress. Ideal for businesses that want full control and customization capabilities with a large ecosystem of plugins.',
+                share: '28%',
+                growth: '15%',
+                icon: 'fab fa-wordpress'
+            },
+            magento: {
+                name: 'Magento',
+                description: 'Enterprise-level e-commerce platform with powerful features for large businesses and complex requirements. Offers extensive customization and scalability.',
+                share: '12%',
+                growth: '8%',
+                icon: 'fas fa-cube'
+            },
+            bigcommerce: {
+                name: 'BigCommerce',
+                description: 'SaaS e-commerce platform that provides enterprise-level features with less technical overhead. Great for mid-sized to large businesses.',
+                share: '15%',
+                growth: '22%',
+                icon: 'fas fa-chart-bar'
+            },
+            custom: {
+                name: 'Custom Solution',
+                description: 'Tailor-made e-commerce solutions built from scratch to meet specific business requirements. Offers maximum flexibility and control.',
+                share: '20%',
+                growth: '12%',
+                icon: 'fas fa-code'
+            }
+        };
+        
+        // Platform click handlers
+        document.querySelectorAll('.ecommerce-platform').forEach(platform => {
+            platform.addEventListener('click', () => {
+                const platformType = platform.getAttribute('data-platform');
+                const data = platformData[platformType];
+                
+                if (data) {
+                    document.getElementById('platformName').textContent = data.name;
+                    document.getElementById('platformDescription').textContent = data.description;
+                    document.getElementById('platformShare').textContent = data.share;
+                    document.getElementById('platformGrowth').textContent = data.growth;
+                    document.querySelector('.platform-detail .platform-icon i').className = data.icon + ' text-4xl';
+                    
+                    platformOverlay.classList.add('active');
+                    
+                    // Add success animation to clicked platform
+                    const platformElement = platform;
+                    platformElement.style.transform += ' translateZ(100px) rotateY(720deg) scale(1.3)';
+                    platformElement.style.background = 'rgba(255, 255, 255, 0.35)';
+                    
+                    setTimeout(() => {
+                        platformElement.style.transform = platformElement.style.transform.replace(' translateZ(100px) rotateY(720deg) scale(1.3)', '');
+                        platformElement.style.background = 'rgba(255, 255, 255, 0.18)';
+                    }, 1500);
+                }
+            });
+        });
+        
+        // Close platform overlay
+        closeOverlay.addEventListener('click', () => {
+            platformOverlay.classList.remove('active');
+        });
+        
+        // Close overlay on background click
+        platformOverlay.addEventListener('click', (e) => {
+            if (e.target === platformOverlay) {
+                platformOverlay.classList.remove('active');
+            }
+        });
+        
+        // Validation patterns
+        const nameRegex = /^[A-Za-z\s]{3,}$/;
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        const phoneRegex = /^[6-9]\d{9}$/;
+        
+        // SIMPLE Phone number input - NO FORMATTING, just numbers
+        phoneInput.addEventListener('input', (e) => {
+            // Remove all non-numeric characters
+            let value = e.target.value.replace(/\D/g, '');
+            
+            // Limit to 10 digits
+            if (value.length > 10) {
+                value = value.substring(0, 10);
+            }
+            
+            // Update the input value
+            e.target.value = value;
+            
+            // Clear any error styling
+            phoneContainer.classList.remove('error', 'success');
+            const errorElement = phoneContainer.parentElement.parentElement.querySelector('.error-message');
+            errorElement.style.display = 'none';
+            
+            // Add success styling if valid
+            if (phoneRegex.test(value) && value.length === 10) {
+                phoneContainer.classList.add('success');
+            }
+        });
+        
+        // Phone validation function
+        function validatePhoneField() {
+            const value = phoneInput.value;
+            const errorElement = phoneContainer.parentElement.parentElement.querySelector('.error-message');
+            
+            if (!value.trim()) {
+                phoneContainer.classList.add('error');
+                phoneContainer.classList.remove('success');
+                errorElement.style.display = 'flex';
+                return false;
+            }
+            
+            if (!phoneRegex.test(value) || value.length !== 10) {
+                phoneContainer.classList.add('error');
+                phoneContainer.classList.remove('success');
+                errorElement.style.display = 'flex';
+                return false;
+            } else {
+                phoneContainer.classList.remove('error');
+                phoneContainer.classList.add('success');
+                errorElement.style.display = 'none';
+                return true;
+            }
+        }
+        
+        // Real-time validation with visual feedback
+        const validateField = (field, regex, minLength = 0) => {
+            const errorElement = field.parentElement.parentElement.querySelector('.error-message');
+            
+            if (!field.value.trim()) {
+                field.classList.add('error');
+                field.classList.remove('success');
+                errorElement.style.display = 'flex';
+                return false;
+            }
+            
+            if (field.id === 'message' && field.value.trim().length < 20) {
+                field.classList.add('error');
+                field.classList.remove('success');
+                errorElement.style.display = 'flex';
+                return false;
+            }
+            
+            if (!regex.test(field.value.trim())) {
+                field.classList.add('error');
+                field.classList.remove('success');
+                errorElement.style.display = 'flex';
+                return false;
+            } else {
+                field.classList.remove('error');
+                field.classList.add('success');
+                errorElement.style.display = 'none';
+                return true;
+            }
+        };
+        
+        // Add event listeners for real-time validation
+        const formFields = ['fullName', 'email', 'address', 'message'];
+        formFields.forEach(fieldId => {
+            const field = document.getElementById(fieldId);
+            if (field) {
+                field.addEventListener('blur', () => {
+                    if (fieldId === 'fullName') validateField(field, nameRegex);
+                    if (fieldId === 'email') validateField(field, emailRegex);
+                    if (fieldId === 'address') validateField(field, /^.{10,}$/); // Minimum 10 chars for address
+                    if (fieldId === 'message') validateField(field, /^.{20,}$/); // Minimum 20 chars for message
+                });
+                
+                field.addEventListener('input', () => {
+                    // Clear error on typing
+                    const errorElement = field.parentElement.parentElement.querySelector('.error-message');
+                    if (field.value.trim()) {
+                        errorElement.style.display = 'none';
+                        field.classList.remove('error');
+                    }
+                });
+            }
+        });
+        
+        // Phone field specific validation
+        phoneInput.addEventListener('blur', validatePhoneField);
+        
+        // Form submission
+        contactForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            // Validate all required fields
+            const fullName = document.getElementById('fullName');
+            const email = document.getElementById('email');
+            const address = document.getElementById('address');
+            const message = document.getElementById('message');
+            
+            const isNameValid = validateField(fullName, nameRegex);
+            const isEmailValid = validateField(email, emailRegex);
+            const isPhoneValid = validatePhoneField();
+            const isAddressValid = validateField(address, /^.{10,}$/);
+            const isMessageValid = validateField(message, /^.{20,}$/);
+            
+            if (isNameValid && isEmailValid && isPhoneValid && isAddressValid && isMessageValid) {
+                // Show loading overlay
+                submitBtn.disabled = true;
+                submitBtn.classList.add('loading');
+                loadingOverlay.classList.add('active');
+                
+                // Get form data with complete phone number
+                const formData = {
+                    fullName: fullName.value.trim(),
+                    email: email.value.trim(),
+                    phone: '+91 ' + phoneInput.value.trim(),
+                    address: address.value.trim(),
+                    message: message.value.trim(),
+                    newsletter: document.getElementById('newsletter').checked
+                };
+                
+                // Simulate API call
+                setTimeout(() => {
+                    // Hide loading overlay
+                    loadingOverlay.classList.remove('active');
+                    submitBtn.disabled = false;
+                    submitBtn.classList.remove('loading');
+                    
+                    // Show success notification
+                    notification.classList.add('show');
+                    
+                    // Log form data
+                    console.log('Contact form submitted:', formData);
+                    
+                    // Reset form after delay
+                    setTimeout(() => {
+                        contactForm.reset();
+                        charCount.textContent = '0';
+                        charCount.style.color = '#94a3b8';
+                        
+                        // Reset all input styles
+                        formFields.forEach(fieldId => {
+                            const field = document.getElementById(fieldId);
+                            if (field) {
+                                field.classList.remove('error', 'success');
+                            }
+                        });
+                        
+                        // Reset phone container
+                        phoneContainer.classList.remove('error', 'success');
+                    }, 3000);
+                    
+                    // Hide notification after 8 seconds
+                    setTimeout(() => {
+                        notification.classList.remove('show');
+                    }, 8000);
+                }, 2000);
+            } else {
+                // Add shake animation to form
+                contactForm.style.animation = 'none';
+                contactForm.offsetHeight;
+                contactForm.style.animation = 'shake 0.5s ease-in-out';
+                
+                // Scroll to first error
+                const firstError = contactForm.querySelector('.error, .phone-input-container.error');
+                if (firstError) {
+                    firstError.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    if (firstError.id !== 'phoneContainer') {
+                        firstError.focus();
+                    } else {
+                        phoneInput.focus();
+                    }
+                }
+            }
+        });
+        
+        // Close notification
+        closeNotification.addEventListener('click', () => {
+            notification.classList.remove('show');
+        });
+        
+        // Trust badge hover effects
+        const trustBadges = document.querySelectorAll('.trust-badge');
+        trustBadges.forEach(badge => {
+            badge.addEventListener('mouseenter', () => {
+                const icon = badge.querySelector('i');
+                icon.style.transform = 'rotate(15deg) scale(1.2)';
+            });
+            
+            badge.addEventListener('mouseleave', () => {
+                const icon = badge.querySelector('i');
+                icon.style.transform = 'rotate(0) scale(1)';
+            });
+        });
+        
+        // Initialize with entrance animation
+        window.addEventListener('load', () => {
+            const professionalCard = document.querySelector('.professional-card');
+            professionalCard.style.opacity = '0';
+            professionalCard.style.transform = 'translateY(40px) scale(0.98)';
+            
+            setTimeout(() => {
+                professionalCard.style.transition = 'opacity 0.8s ease, transform 0.8s cubic-bezier(0.34, 1.56, 0.64, 1)';
+                professionalCard.style.opacity = '1';
+                professionalCard.style.transform = 'translateY(0) scale(1)';
+            }, 300);
+            
+            // Animate 3D platforms sequentially
+            const platforms = document.querySelectorAll('.ecommerce-platform');
+            platforms.forEach((platform, index) => {
+                platform.style.opacity = '0';
+                platform.style.transform += ' translateZ(-150px) rotateY(360deg) scale(0.5)';
+                
+                setTimeout(() => {
+                    platform.style.transition = 'opacity 1s ease, transform 1.5s cubic-bezier(0.34, 1.56, 0.64, 1)';
+                    platform.style.opacity = '1';
+                    platform.style.transform = platform.style.transform.replace(' translateZ(-150px) rotateY(360deg) scale(0.5)', '');
+                }, 500 + (index * 300));
+            });
+        });
+        
+        // Smooth scroll to form on mobile
+        document.querySelectorAll('.form-input, .phone-input').forEach(input => {
+            input.addEventListener('focus', () => {
+                if (window.innerWidth < 768) {
+                    setTimeout(() => {
+                        input.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    }, 300);
+                }
+            });
+        });
+        
+        // Prevent non-numeric input in phone field
+        phoneInput.addEventListener('keydown', (e) => {
+            // Allow: backspace, delete, tab, escape, enter
+            if ([46, 8, 9, 27, 13].includes(e.keyCode) ||
+                // Allow: Ctrl+A, Ctrl+C, Ctrl+V, Ctrl+X
+                (e.keyCode === 65 && (e.ctrlKey || e.metaKey)) ||
+                (e.keyCode === 67 && (e.ctrlKey || e.metaKey)) ||
+                (e.keyCode === 86 && (e.ctrlKey || e.metaKey)) ||
+                (e.keyCode === 88 && (e.ctrlKey || e.metaKey)) ||
+                // Allow: home, end, left, right
+                (e.keyCode >= 35 && e.keyCode <= 39)) {
+                return;
+            }
+            
+            // Ensure that it's a number and stop the keypress
+            if ((e.shiftKey || (e.keyCode < 48 || e.keyCode > 57)) && (e.keyCode < 96 || e.keyCode > 105)) {
+                e.preventDefault();
+            }
+        });
+    </script>
+</body>
+</html>
